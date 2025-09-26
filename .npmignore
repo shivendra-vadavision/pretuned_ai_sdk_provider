@@ -1,0 +1,25 @@
+# Source files
+src/
+tsconfig.json
+tsconfig.build.json
+tsup.config.ts
+
+# Development
+.github/
+examples/
+docs/
+scripts/
+*.test.ts
+jest.config.js
+.eslintrc.js
+.prettierrc
+
+# Build tools
+.vscode/
+.idea/
+.DS_Store
+*.log
+coverage/
+
+# CI/CD
+.github/
